@@ -1,0 +1,209 @@
+{
+  "regioes": [
+    {
+      "id": "aurora",
+      "nome": "Campos de Aurora",
+      "curto": "Aurora",
+      "min_lvl": 1,
+      "max_lvl": 9,
+      "qtd_mobs": 270,
+      "tema": "Campos verdes e vila medieval",
+      "clima": "Ensolarado",
+      "elementos": [
+        "Terra",
+        "Natureza"
+      ],
+      "cidade": "Vila de Lunaris",
+      "castelo": "Castelo de Aurora",
+      "dungeon": "Mina Abandonada de Bell",
+      "cristal": "Cristal de Aurora",
+      "cores": "Verde, amarelo e azul",
+      "vegetacao": "Papoulas vermelhas, girassóis, sinos azuis, carvalhos, macieiras, trigo dourado",
+      "miniboss": "Slime Rei",
+      "chefe": "Lobo Alfa de Bell",
+      "missao": "O Primeiro Fragmento"
+    },
+    {
+      "id": "sylvara",
+      "nome": "Floresta de Sylvara",
+      "curto": "Sylvara",
+      "min_lvl": 10,
+      "max_lvl": 17,
+      "qtd_mobs": 240,
+      "tema": "Floresta encantada",
+      "clima": "Úmido e sombreado",
+      "elementos": [
+        "Natureza",
+        "Vento",
+        "Magia"
+      ],
+      "cidade": "Aldeia de Elowen",
+      "castelo": "Castelo de Elowen",
+      "dungeon": "Raízes do Ancião",
+      "cristal": "Cristal da Vida",
+      "cores": "Verde escuro e lilás",
+      "vegetacao": "Cogumelo luminescente, orquídea violeta, lírio de Ether, samambaias, cipós, flor carnívora",
+      "miniboss": "Aranha Rainha Virella",
+      "chefe": "Ent Ancião Sylvar",
+      "missao": "As Raízes que Sussurram"
+    },
+    {
+      "id": "nym",
+      "nome": "Pântano de Nym",
+      "curto": "Nym",
+      "min_lvl": 18,
+      "max_lvl": 25,
+      "qtd_mobs": 240,
+      "tema": "Pântano sombrio",
+      "clima": "Chuvoso e nebuloso",
+      "elementos": [
+        "Água",
+        "Veneno",
+        "Trevas"
+      ],
+      "cidade": "Refúgio de Morwen",
+      "castelo": "Fortaleza de Morwen",
+      "dungeon": "Cripta dos Afogados",
+      "cristal": "Cristal das Marés",
+      "cores": "Verde musgo e cinza",
+      "vegetacao": "Salgueiro negro, juncos, cogumelo tóxico, lótus espectral, vitórias-régias, árvores retorcidas",
+      "miniboss": "Bruxa Maldria",
+      "chefe": "Hidra Nym'Zul",
+      "missao": "Os Mortos Não Dormem"
+    },
+    {
+      "id": "karst",
+      "nome": "Cordilheira de Karst",
+      "curto": "Karst",
+      "min_lvl": 26,
+      "max_lvl": 34,
+      "qtd_mobs": 270,
+      "tema": "Montanhas e minas",
+      "clima": "Frio",
+      "elementos": [
+        "Terra",
+        "Fogo",
+        "Gelo"
+      ],
+      "cidade": "Fortaleza de Durkan",
+      "castelo": "Castelo de Durkan",
+      "dungeon": "Minas de Ferro Negro",
+      "cristal": "Cristal da Forja",
+      "cores": "Cinza, branco e laranja",
+      "vegetacao": "Pinheiros, arbustos resistentes, flores de neve, musgos de pedra, cactos de altitude",
+      "miniboss": "Minotauro Grom",
+      "chefe": "Golem Vulkar",
+      "missao": "O Coração da Montanha"
+    },
+    {
+      "id": "zahra",
+      "nome": "Deserto de Zahra",
+      "curto": "Zahra",
+      "min_lvl": 35,
+      "max_lvl": 42,
+      "qtd_mobs": 240,
+      "tema": "Deserto e civilização antiga",
+      "clima": "Quente e seco",
+      "elementos": [
+        "Fogo",
+        "Vento",
+        "Luz"
+      ],
+      "cidade": "Cidade de Sahar",
+      "castelo": "Palácio de Sahar",
+      "dungeon": "Templo de Anúbis",
+      "cristal": "Cristal Solar",
+      "cores": "Dourado, bege e azul",
+      "vegetacao": "Palmeira de tâmaras, cactos, lírio do deserto, flor de cacto, arbustos secos",
+      "miniboss": "Verme de Areia Zakar",
+      "chefe": "Anúbis, Guardião Solar",
+      "missao": "O Sol Enterrado"
+    },
+    {
+      "id": "asterion",
+      "nome": "Reino de Asterion",
+      "curto": "Asterion",
+      "min_lvl": 43,
+      "max_lvl": 50,
+      "qtd_mobs": 240,
+      "tema": "Reino medieval sombrio",
+      "clima": "Chuva, neblina e eclipse",
+      "elementos": [
+        "Trevas",
+        "Fogo",
+        "Magia"
+      ],
+      "cidade": "Asterion Baixa",
+      "castelo": "Castelo de Asterion",
+      "dungeon": "Abismo dos Seis Cristais",
+      "cristal": "Cristal do Eclipse",
+      "cores": "Preto, vermelho e roxo",
+      "vegetacao": "Rosas negras, árvores mortas, espinhos, flores de sangue, musgo escuro, trepadeiras corrompidas",
+      "miniboss": "Cavaleiro Negro Darius",
+      "chefe": "Aetherion, Rei Sem Coroa",
+      "missao": "A Guerra dos Fragmentos"
+    }
+  ],
+  "submapas_aurora": [
+    {
+      "id": "AU01",
+      "nome": "Vila de Lunaris",
+      "lvl": "1",
+      "tipo": "safe_zone"
+    },
+    {
+      "id": "AU02",
+      "nome": "Estrada Sul",
+      "lvl": "1–2",
+      "tipo": "field"
+    },
+    {
+      "id": "AU03",
+      "nome": "Fazenda de Thomas",
+      "lvl": "2–3",
+      "tipo": "field"
+    },
+    {
+      "id": "AU04",
+      "nome": "Campo dos Girassóis",
+      "lvl": "3–4",
+      "tipo": "field"
+    },
+    {
+      "id": "AU05",
+      "nome": "Lago Azul",
+      "lvl": "4–5",
+      "tipo": "field"
+    },
+    {
+      "id": "AU06",
+      "nome": "Bosque Pequeno",
+      "lvl": "5–6",
+      "tipo": "field"
+    },
+    {
+      "id": "AU07",
+      "nome": "Colina dos Lobos",
+      "lvl": "6–7",
+      "tipo": "field"
+    },
+    {
+      "id": "AU08",
+      "nome": "Mina de Bell",
+      "lvl": "7–8",
+      "tipo": "dungeon"
+    },
+    {
+      "id": "AU09",
+      "nome": "Castelo de Aurora",
+      "lvl": "8–9",
+      "tipo": "castle"
+    },
+    {
+      "id": "AU10",
+      "nome": "Fronteira de Sylvara",
+      "lvl": "9–10",
+      "tipo": "border"
+    }
+  ]
+}

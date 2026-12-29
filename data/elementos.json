@@ -1,0 +1,80 @@
+{
+  "bonus_cartas": {
+    "Fogo": "STR +2 / INT +2 (dano em área e queimadura)",
+    "Água": "INT +2 / AGI +2 (cura e controle)",
+    "Terra": "VIT +3 (sustentação e HP)",
+    "Vento": "AGI +3 (mobilidade e esquiva)",
+    "Luz": "INT +4 (purificação — só cai de MVP!)",
+    "Trevas": "Dano sombrio (só cai de MVP!)"
+  },
+  "vantagens": {
+    "Fogo": [
+      "Natureza",
+      "Gelo"
+    ],
+    "Água": [
+      "Fogo"
+    ],
+    "Terra": [
+      "Raio"
+    ],
+    "Vento": [
+      "Terra"
+    ],
+    "Raio": [
+      "Água"
+    ],
+    "Veneno": [
+      "Natureza",
+      "Equilibrado"
+    ],
+    "Gelo": [
+      "Fogo"
+    ],
+    "Luz": [
+      "Trevas"
+    ],
+    "Trevas": [
+      "Luz"
+    ]
+  },
+  "multiplicadores": {
+    "fraqueza": 1.25,
+    "neutro": 1.0,
+    "resistencia": 0.8,
+    "alta_resistencia": 0.6
+  },
+  "raridades": {
+    "Comum": {
+      "cor": "#9ca3af",
+      "drop_pct": 5.0
+    },
+    "Incomum": {
+      "cor": "#4ade80",
+      "drop_pct": 2.0
+    },
+    "Rara": {
+      "cor": "#60a5fa",
+      "drop_pct": 0.8
+    },
+    "Épica": {
+      "cor": "#c084fc",
+      "drop_pct": 0.3
+    },
+    "Lendária": {
+      "cor": "#fbbf24",
+      "drop_pct": 0.1
+    },
+    "Mítica": {
+      "cor": "#f87171",
+      "drop_pct": 0.05
+    }
+  },
+  "regra_critica_mvp": "Monstros e chefes de elemento Luz ou Trevas NÃO dropam carta em mob comum (Somente MVP, 0%).",
+  "escala_grupo_hp": {
+    "1": 1.0,
+    "2": 1.65,
+    "3": 2.2,
+    "4": 2.7
+  }
+}
